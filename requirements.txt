@@ -1,4 +1,3 @@
-
 Flask
 Flask-SQLAlchemy
 SQLAlchemy
@@ -6,3 +5,4 @@ python-dotenv
 pandas
 pytest
 requests
+gunicorn
